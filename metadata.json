@@ -1,0 +1,8 @@
+{
+  "name": "NEXUS DESKTOP MOBILE",
+  "description": "Sistema operacional de desktop virtual moderno e futurista para celular e tablet Android, com janelas independentes, gerenciador de arquivos, navegador, assistente IA NEXUS e estúdio musical.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

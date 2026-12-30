@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#05070D"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#00A8FF" stroke-opacity="0.32" stroke-width="4"/>
+  <path d="M148 364V148H198L314 300V148H364V364H314L198 212V364H148Z" fill="#00A8FF"/>
+  <path d="M148 364V148H198L314 300V148H364V364H314L198 212V364H148Z" fill="url(#nexusGlow)" fill-opacity="0.55"/>
+  <defs>
+    <linearGradient id="nexusGlow" x1="148" y1="148" x2="364" y2="364" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+</svg>
